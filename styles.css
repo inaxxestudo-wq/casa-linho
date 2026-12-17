@@ -83,7 +83,7 @@ h3 { font-weight: 400; line-height: 1.15; letter-spacing: -0.02em; }
 .imersao__palco { position: relative; display: grid; align-items: end; min-height: min(100svh, 1100px); overflow: clip; color: var(--color-paper); }
 .imersao__foto { position: absolute; inset: 0; background: var(--color-ink-2); }
 .imersao__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
-.imersao__foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in oklab, var(--color-ink) 80%, transparent), transparent 62%), linear-gradient(to right, color-mix(in oklab, var(--color-ink) 72%, transparent), transparent 58%); }
+.imersao__foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in oklab, var(--color-ink) 88%, transparent), transparent 82%), linear-gradient(to right, color-mix(in oklab, var(--color-ink) 78%, transparent), color-mix(in oklab, var(--color-ink) 56%, transparent) 36%, transparent 70%); }
 .imersao__frase { position: relative; box-sizing: content-box; max-width: 15ch; padding: var(--space-2xl) max(var(--gutter), (100% - var(--container)) / 2 + var(--gutter)); font-family: var(--font-display); font-size: clamp(2rem, 2.4vw + 1rem, 3.25rem); font-weight: 300; line-height: 1.12; letter-spacing: -0.02em; }
 .imersao.viva { height: 175svh; }
 .viva .imersao__palco { position: sticky; top: 0; height: 100svh; }
@@ -114,10 +114,14 @@ h3 { font-weight: 400; line-height: 1.15; letter-spacing: -0.02em; }
 .duvidas::before { bottom: -200px; left: -420px; background: radial-gradient(closest-side, color-mix(in oklab, var(--aura-3) 38%, transparent), color-mix(in oklab, var(--aura-3) 16%, transparent) 55%, transparent); }
 .equipe__grade { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr) minmax(0, 4fr); gap: var(--gap-columns); align-items: end; margin: var(--space-2xl) 0 0; padding: 0; list-style: none; }
 .pessoa__foto { overflow: hidden; margin-bottom: var(--space-lg); border-radius: var(--radius-card); background: var(--color-paper-2); }
-.pessoa__foto img { width: 100%; height: 440px; object-fit: cover; object-position: 50% 25%; }
-.js .pessoa__foto img, .js .local__foto img { transform: scale(1.16); transition: transform 1800ms var(--ease-out); }
-.js .visivel .pessoa__foto img, .js .local__foto.visivel img { transform: none; }
-.pessoa:first-child .pessoa__foto img { height: 560px; }
+.pessoa__foto { position: relative; display: grid; place-items: center; height: 440px; background: radial-gradient(70% 55% at 30% 25%, var(--tom-a), transparent), radial-gradient(75% 60% at 75% 80%, var(--tom-b), transparent), var(--color-paper-2); --tom-a: var(--aura-1); --tom-b: var(--aura-4); }
+.pessoa:nth-child(2) .pessoa__foto { --tom-a: var(--aura-2); --tom-b: var(--aura-1); }
+.pessoa:nth-child(3) .pessoa__foto { --tom-a: var(--aura-6); --tom-b: var(--aura-3); }
+.pessoa__letra { font-family: var(--font-display); font-size: clamp(9rem, 17vw, 16rem); font-weight: 300; line-height: 1; color: var(--color-accent); }
+.pessoa__lugar { position: absolute; inset: auto var(--space-lg) var(--space-lg); font-size: var(--text-sm); color: var(--color-ink-2); }
+.js .pessoa__letra, .js .local__foto img { transform: scale(1.16); transition: transform 1800ms var(--ease-out); }
+.js .visivel .pessoa__letra, .js .local__foto.visivel img { transform: none; }
+.pessoa:first-child .pessoa__foto { height: 560px; }
 .pessoa p { max-width: 36ch; margin-top: var(--space-xs); color: var(--color-ink-2); }
 .pessoa .registro { font-size: var(--text-sm); color: var(--color-muted); }
 .pessoa { align-self: start; }
@@ -225,6 +229,10 @@ html:not(.js) #form-agenda .btn { display: none; }
 .rodape dt { margin-bottom: var(--space-2xs); font-weight: 600; }
 .rodape dd { margin: 0; font-size: var(--text-lg); }
 .creditos { max-width: 60ch; font-size: var(--text-sm); color: var(--color-paper-3); }
+.autores { grid-column: -2 / -1; font-size: var(--text-sm); color: var(--color-paper-3); }
+.autores summary { min-height: 44px; padding-block: var(--space-sm); cursor: pointer; }
+.autores ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-lg); margin: 0 0 var(--space-sm); padding: 0; list-style: none; }
+.autores a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; }
 
 @media (min-width: 60.01rem) and (max-height: 800px) {
   .agenda { padding-block: var(--space-lg); }
@@ -267,7 +275,8 @@ html:not(.js) #form-agenda .btn { display: none; }
   .balao p { font-size: var(--text-lg); }
   .digitando { left: var(--space-lg); top: var(--space-lg); }
   .equipe__grade { grid-template-columns: minmax(0, 1fr); margin-top: var(--space-xl); }
-  .pessoa .pessoa__foto img, .pessoa:first-child .pessoa__foto img { height: 380px; }
+  .imersao__foto::after { background: linear-gradient(to top, color-mix(in oklab, var(--color-ink) 90%, transparent), color-mix(in oklab, var(--color-ink) 76%, transparent) 45%, transparent 85%); }
+  .pessoa .pessoa__foto, .pessoa:first-child .pessoa__foto { height: 260px; }
   .pessoa__foto { margin-bottom: var(--space-md); }
   .relatos__grade { display: flex; gap: var(--space-sm); margin: var(--space-xl) calc(-1 * var(--gutter)) 0; padding-inline: var(--gutter); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none; }
   .relato { flex: none; width: 84%; padding: var(--space-lg); scroll-snap-align: start; }
