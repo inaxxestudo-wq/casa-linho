@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-2xl: 1.75rem;
+  --text-display: clamp(2.875rem, 6.2vw + 0.25rem, 6.5rem);
+  --text-section: clamp(2.375rem, 3.4vw + 1rem, 4.25rem); --text-marca: 20.4vw; --text-title: clamp(1.5rem, 1vw + 1rem, 2.125rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --ease-soft: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --dur-micro: 120ms; --dur-short: 260ms; --dur-long: 520ms; --dur-deck: 900ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap: 144px;
+  --z-raised: 10; --z-sticky-nav: 300; --z-toast: 500;
+  /* Pele, vinho e névoa: as cores saem das próprias fotos */
+  --color-paper: oklch(97.5% 0.009 25); --color-paper-2: oklch(93.5% 0.022 25); --color-paper-3: oklch(88% 0.04 28);
+  --color-ink: oklch(24% 0.045 5); --color-ink-2: oklch(38% 0.045 5); --color-muted: oklch(47% 0.035 8);
+  --color-rule: oklch(86% 0.025 20); --color-sand: oklch(84% 0.06 62); --color-mist: oklch(90% 0.018 255);
+  --color-accent: oklch(39% 0.13 5); --color-accent-2: oklch(46% 0.15 6); --color-accent-ink: oklch(97.5% 0.009 25); --color-focus: oklch(42% 0.18 5);
+  /* Auras: uma luz para cada tratamento */
+  --aura-1: oklch(86% 0.075 20); --aura-2: oklch(87% 0.045 245); --aura-3: oklch(81% 0.1 42); --aura-4: oklch(87% 0.095 85); --aura-5: oklch(81% 0.07 55); --aura-6: oklch(87% 0.09 62);
+  --dur-aura: 1600ms;
+  --font-display: "Newsreader", "Iowan Old Style", Georgia, serif; --font-body: "Urbanist", ui-sans-serif, system-ui, sans-serif;
+  --display-weight: 300; --tracking-display: -0.03em;
+  --radius-card: 36px; --radius-inner: 20px; --radius-pill: 999px;
+  --shadow-deck: 0 28px 60px -24px oklch(24% 0.045 5 / 0.38);
+}

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica de estética na Vila Serena | Casa Linho</title>
+<meta name="description" content="Limpeza de pele, drenagem, peeling e laser na Vila Serena, com avaliação e plano por escrito. Página de demonstração de uma clínica fictícia.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Casa Linho | Sua pele, ouvida com calma">
+<meta property="og:description" content="Conheça os tratamentos e marque sua avaliação pelo WhatsApp.">
+<meta property="og:url" content="https://inaxxestudo-wq.github.io/casa-linho/">
+<meta property="og:image" content="https://inaxxestudo-wq.github.io/casa-linho/images/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fdf5f4">
+<link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<p class="aviso">Página de demonstração. Clínica, equipe, preços e depoimentos são fictícios.</p>
+
+<header class="topo">
+  <a class="marca" href="#inicio">Casa Linho</a>
+  <nav aria-label="Principal">
+    <a class="nav-link" href="#consulta">Como funciona</a>
+    <a class="nav-link" href="#equipe">Equipe</a>
+    <a class="nav-link" href="#duvidas">Dúvidas</a>
+    <a class="nav-link nav-link--acao" href="#agendar">Agendar</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="inicio">
+    <div class="aura" id="aura" aria-hidden="true"><i class="acesa"></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="hero__texto">
+      <h1><span class="sobe">Sua pele,</span> <span class="sobe">ouvida com calma</span></h1>
+      <p class="lead surge">Rosto e corpo cuidados a partir de uma boa avaliação.</p>
+      <a class="btn surge" href="#agendar">Agendar avaliação</a>
+    </div>
+
+    <div class="leque" role="group" aria-roledescription="carrossel" aria-label="Tratamentos">
+      <ul class="leque__cartas" id="cartas">
+        <li class="carta"><img fetchpriority="high" src="images/cartao-limpeza.webp" width="720" height="946" alt="Mulher deitada com máscara facial durante uma limpeza de pele"><div class="carta__texto"><h2>Limpeza de pele</h2><div class="carta__mais"><p>Higienização, extração cuidadosa e finalização calmante.</p><a href="#agendar" data-interesse="Limpeza de pele">Quero saber</a></div></div></li>
+        <li class="carta"><img src="images/cartao-drenagem.webp" width="720" height="946" alt="Mulher deitada recebendo toque leve das mãos no ombro"><div class="carta__texto"><h2>Drenagem linfática</h2><div class="carta__mais"><p>Toque leve e ritmo lento, em sala reservada.</p><a href="#agendar" data-interesse="Drenagem linfática">Quero saber</a></div></div></li>
+        <li class="carta"><img src="images/cartao-peeling.webp" width="720" height="946" alt="Profissional aplicando produto no rosto de uma mulher com pincel"><div class="carta__texto"><h2>Peeling</h2><div class="carta__mais"><p>Indicado somente depois da avaliação.</p><a href="#agendar" data-interesse="Peeling">Quero saber</a></div></div></li>
+        <li class="carta"><img src="images/cartao-hidratacao.webp" width="720" height="946" alt="Mulher sorrindo enquanto passa creme na bochecha"><div class="carta__texto"><h2>Hidratação facial</h2><div class="carta__mais"><p>Máscara e ativos conforme o seu tipo de pele.</p><a href="#agendar" data-interesse="Hidratação facial">Quero saber</a></div></div></li>
+        <li class="carta"><img src="images/cartao-massagem.webp" width="720" height="946" alt="Mãos posicionando pedras quentes nas costas de uma pessoa"><div class="carta__texto"><h2>Massagem relaxante</h2><div class="carta__mais"><p>Pressão combinada com você antes de começar.</p><a href="#agendar" data-interesse="Massagem relaxante">Quero saber</a></div></div></li>
+        <li class="carta"><img src="images/cartao-laser.webp" width="720" height="946" alt="Aparelho de laser sendo aplicado na perna de uma pessoa"><div class="carta__texto"><h2>Depilação a laser</h2><div class="carta__mais"><p>O número de sessões é conversado na avaliação.</p><a href="#agendar" data-interesse="Depilação a laser">Quero saber</a></div></div></li>
+      </ul>
+      <div class="leque__controles">
+        <button type="button" id="anterior" aria-label="Tratamento anterior"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button type="button" id="pausa">Pausar</button>
+        <button type="button" id="proximo" aria-label="Próximo tratamento"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="imersao" id="imersao" aria-label="Nosso jeito de atender">
+    <div class="imersao__palco">
+      <picture class="imersao__foto">
+        <source media="(max-width: 40rem)" srcset="images/calma-celular.webp" width="1000" height="1700">
+        <img src="images/calma.webp" width="2400" height="1500" alt="Mulher de olhos fechados, com luz suave no rosto e tecido claro ao fundo" loading="lazy">
+      </picture>
+      <p class="imersao__frase" id="frase">Antes de qualquer procedimento, a gente conversa. Você entende o que vai ser feito, quanto custa e decide sem pressa.</p>
+    </div>
+  </section>
+
+  <section class="container" id="consulta" aria-labelledby="t-consulta">
+    <h2 id="t-consulta" data-surge>Do primeiro oi ao seu plano</h2>
+    <ol class="pilha">
+      <li class="passo passo--rosa"><div class="passo__texto"><h3>Você conta o que incomoda</h3><p>O que já tentou, como é sua rotina e o que espera. Sem julgamento e sem roteiro de venda.</p></div><img src="images/etapa-conversa.webp" width="1280" height="960" alt="Profissional de jaleco sorrindo ao conversar com uma cliente" loading="lazy"></li>
+      <li class="passo passo--areia"><div class="passo__texto"><h3>A profissional avalia sua pele</h3><p>Ela observa, pergunta e explica o que faz sentido para você. E também o que não faz.</p></div><img src="images/etapa-avaliacao.webp" width="1280" height="960" alt="Mãos com luvas avaliando o rosto de uma mulher deitada" loading="lazy"></li>
+      <li class="passo passo--nevoa"><div class="passo__texto"><h3>Você recebe o plano por escrito</h3><p>Cuidados, valores e número de sessões. Leve para casa e decida quando quiser.</p></div><img src="images/etapa-plano.webp" width="1280" height="960" alt="Mulher rindo com a mão próxima ao rosto" loading="lazy"></li>
+    </ol>
+  </section>
+
+  <section class="container equipe" id="equipe" aria-labelledby="t-equipe">
+    <h2 id="t-equipe" data-surge>Quem cuida de você</h2>
+    <ul class="equipe__grade">
+      <li class="pessoa" data-surge><div class="pessoa__foto"><img src="images/equipe-helena.webp" width="1100" height="1200" alt="Retrato de Helena, de cabelo loiro e roupa clara" loading="lazy"></div><h3>Helena Prado</h3><p>Biomédica esteta e responsável técnica. Faz as primeiras avaliações, o peeling e o laser.</p><p class="registro">Registro de exemplo: CRBM 00000</p></li>
+      <li class="pessoa" data-surge><div class="pessoa__foto"><img src="images/equipe-marina.webp" width="800" height="1000" alt="Retrato de Marina em uma sala de atendimento" loading="lazy"></div><h3>Marina Couto</h3><p>Esteticista. Cuida da limpeza de pele e da hidratação.</p></li>
+      <li class="pessoa" data-surge><div class="pessoa__foto"><img src="images/equipe-livia.webp" width="800" height="1000" alt="Retrato de Lívia, sorrindo, de camisa clara" loading="lazy"></div><h3>Lívia Duarte</h3><p>Fisioterapeuta. Cuida da drenagem e das massagens.</p></li>
+    </ul>
+  </section>
+
+  <section class="relatos" id="relatos" aria-labelledby="t-relatos">
+    <div class="container relatos__topo" data-surge>
+      <h2 id="t-relatos">Quem já deitou na nossa maca</h2>
+      <p class="nota-media"><strong>4,9</strong> de média em 312 avaliações<span>Números e depoimentos fictícios, criados para esta demonstração.</span></p>
+    </div>
+    <div class="container">
+      <ul class="relatos__grade" id="relatos-lista">
+        <li class="relato" data-surge><blockquote>Foi a primeira vez que alguém me disse que eu não precisava do procedimento que pedi.</blockquote><p><strong>Renata A.</strong>Avaliação facial</p></li>
+        <li class="relato" data-surge><blockquote>Saí com o plano no papel e o valor fechado. Pensei uma semana e voltei tranquila.</blockquote><p><strong>Camila R.</strong>Peeling</p></li>
+        <li class="relato" data-surge><blockquote>A Lívia explica cada movimento antes de começar. Quase dormi na maca.</blockquote><p><strong>Joana M.</strong>Drenagem linfática</p></li>
+        <li class="relato" data-surge><blockquote>Marquei pelo WhatsApp no almoço e já tinha horário para a mesma semana.</blockquote><p><strong>Patrícia L.</strong>Limpeza de pele</p></li>
+        <li class="relato" data-surge><blockquote>Perguntei se o laser doía e recebi uma resposta honesta. Isso me ganhou.</blockquote><p><strong>Bianca T.</strong>Depilação a laser</p></li>
+        <li class="relato" data-surge><blockquote>Lugar silencioso, sem ninguém empurrando pacote. Volto todo mês.</blockquote><p><strong>Sônia F.</strong>Massagem relaxante</p></li>
+      </ul>
+      <div class="relatos__controles"><button type="button" id="relato-anterior" aria-label="Depoimento anterior"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button><span id="relato-conta" aria-live="polite">1 de 6</span><button type="button" id="relato-proximo" aria-label="Próximo depoimento"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button></div>
+    </div>
+  </section>
+
+  <section class="agenda-fora" id="agendar" aria-labelledby="t-agendar">
+    <div class="agenda" data-surge>
+      <div>
+        <h2 id="t-agendar">Marque pelo WhatsApp</h2>
+        <form id="form-agenda" data-whatsapp="" novalidate>
+          <div class="campo">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="given-name" maxlength="60" required aria-describedby="nome-ajuda">
+            <p class="ajuda" id="nome-ajuda" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="interesse">O que você procura</label>
+            <select id="interesse" name="interesse">
+              <option value="">Ainda não sei, quero orientação</option>
+              <option>Limpeza de pele</option>
+              <option>Hidratação facial</option>
+              <option>Peeling</option>
+              <option>Drenagem linfática</option>
+              <option>Massagem relaxante</option>
+              <option>Depilação a laser</option>
+            </select>
+          </div>
+          <fieldset class="seg">
+            <legend>Melhor horário</legend>
+            <div class="seg__trilho">
+              <input type="radio" name="periodo" id="manha" value="de manhã" checked><label for="manha">Manhã</label>
+              <input type="radio" name="periodo" id="tarde" value="à tarde"><label for="tarde">Tarde</label>
+              <input type="radio" name="periodo" id="sabado" value="no sábado"><label for="sabado">Sábado</label>
+              <span class="seg__pilula" aria-hidden="true"></span>
+            </div>
+          </fieldset>
+          <button class="btn" type="submit">Abrir no WhatsApp</button>
+          <p class="ajuda" id="estado" role="status"></p>
+        </form>
+        <noscript><p class="sem-js"><a class="btn" href="https://wa.me/?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Chamar no WhatsApp</a></p></noscript>
+      </div>
+      <div class="conversa">
+        <h3>Sua mensagem fica assim</h3>
+        <div class="balao" id="balao"><p id="mensagem">Olá! Gostaria de agendar uma avaliação. Ainda não sei qual tratamento procurar. Prefiro de manhã.</p><span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <p class="nota">Você revisa tudo antes de enviar. Não escreva dados de saúde aqui: eles são tratados na avaliação.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container duvidas" id="duvidas" aria-labelledby="t-duvidas">
+    <h2 id="t-duvidas" data-surge>Antes de você marcar</h2>
+    <div class="perguntas">
+      <details data-surge open><summary>Preciso saber qual tratamento quero?</summary><p>Não. Conte o que incomoda e a profissional orienta na avaliação.</p></details>
+      <details data-surge><summary>Quanto custa a avaliação?</summary><p>R$ 80, descontados do valor se você fizer o primeiro tratamento com a gente.</p></details>
+      <details data-surge><summary>Vai doer?</summary><p>Depende do procedimento e da sua sensibilidade. A profissional conta o que esperar antes e você pode pedir pausa quando quiser.</p></details>
+      <details data-surge><summary>Quais são as formas de pagamento?</summary><p>Pix, débito ou crédito em até 6 vezes sem juros.</p></details>
+      <details data-surge><summary>Estou grávida ou uso medicação. Posso fazer?</summary><p>Avise ao marcar que precisa falar com a profissional. Só ela pode dizer o que é adequado.</p></details>
+      <details data-surge><summary>Como remarco meu horário?</summary><p>Responda à mesma conversa do WhatsApp e escolha outro dia.</p></details>
+    </div>
+  </section>
+
+  <section class="container local" id="local" aria-labelledby="t-local">
+    <div class="local__foto" data-surge><img src="images/espaco.webp" width="1600" height="1100" alt="Sala de atendimento com maca branca, pia, espelho e parede em tom rosado" loading="lazy"></div>
+    <div class="local__painel" data-surge>
+      <h2 id="t-local">Na Vila Serena, com vaga na porta</h2>
+      <dl>
+        <div><dt>Endereço</dt><dd>Rua das Magnólias, 218</dd></div>
+        <div><dt>Horário</dt><dd>Segunda a sexta, 9h às 19h<br>Sábado, 9h às 14h</dd></div>
+        <div><dt>Como chegar</dt><dd>Três vagas gratuitas e entrada sem degraus</dd></div>
+      </dl>
+      <figure class="mapa">
+        <svg viewBox="0 0 480 220" role="img" aria-label="Mapa ilustrativo: a clínica fica na Rua das Magnólias, ao lado da praça" preserveAspectRatio="xMidYMid slice">
+          <rect class="mapa__chao" width="480" height="220"/>
+          <rect class="mapa__praca" x="300" y="28" width="118" height="70" rx="18"/>
+          <g class="mapa__rua"><path d="M-10 118H490"/><path d="M276 -10V230"/><path d="M96 -10 150 230"/><path d="M440 -10V230"/><path d="M-10 196 490 176"/></g>
+          <text x="146" y="122">Rua das Magnólias</text><text x="334" y="68">Praça</text>
+          <g class="mapa__pino"><circle cx="236" cy="84" r="20"/><circle class="mapa__olho" cx="236" cy="84" r="7"/></g>
+        </svg>
+        <figcaption>Mapa ilustrativo de um endereço fictício.</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="container rodape__grade">
+    <dl>
+      <div><dt>Onde</dt><dd>Rua das Magnólias, 218, Vila Serena</dd></div>
+      <div><dt>Quando</dt><dd>Segunda a sábado</dd></div>
+    </dl>
+    <p class="creditos" data-credits>Clínica, equipe, preços, endereço e depoimentos são fictícios. As pessoas nas fotos não são profissionais nem clientes de uma clínica real. Fotografias: <a href="https://unsplash.com">Unsplash</a>.</p>
+  </div>
+  <p class="rodape__marca">Casa Linho</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
